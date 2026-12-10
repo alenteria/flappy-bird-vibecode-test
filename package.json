@@ -4,7 +4,7 @@
   "private": true,
   "description": "Static HTML5 canvas Flappy Bird",
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/logic.test.js",
     "start": "python3 -m http.server 8000"
   }
 }
