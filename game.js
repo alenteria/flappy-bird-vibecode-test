@@ -112,6 +112,7 @@
     newBest = false;
     flash = 0;
     shake = 0;
+    if (window.Leaderboard) window.Leaderboard.onReset();
   }
 
   function birdOnFloor() {
@@ -211,7 +212,11 @@
       if (state.dead) onDeath();
     } else if (mode === 'dying') {
       L.step(state, dt);
-      if (birdOnFloor()) { mode = 'over'; overTime = 0; }
+      if (birdOnFloor()) {
+        mode = 'over';
+        overTime = 0;
+        if (window.Leaderboard) window.Leaderboard.onGameOver(state.score);
+      }
     } else if (mode === 'over') {
       overTime += dt;
     }

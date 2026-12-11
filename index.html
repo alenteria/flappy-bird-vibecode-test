@@ -10,8 +10,19 @@
   <main class="wrap">
     <canvas id="game" width="400" height="600" aria-label="Flappy Bird game"></canvas>
     <p class="hint">Space / &uarr; / click / tap to flap &middot; P pause &middot; M mute</p>
+    <section id="leaderboard">
+      <h2>Top 10</h2>
+      <ol id="lb-list"></ol>
+      <form id="lb-form" hidden>
+        <label id="lb-label" for="lb-name">Submit your score as:</label>
+        <input id="lb-name" type="text" maxlength="12" autocomplete="off" placeholder="Your name">
+        <button type="submit">Submit</button>
+      </form>
+      <p id="lb-status"></p>
+    </section>
   </main>
   <script src="game-logic.js"></script>
+  <script src="leaderboard.js"></script>
   <script src="game.js"></script>
 </body>
 </html>

@@ -40,3 +40,13 @@ canvas {
   opacity: 0.75;
   text-align: center;
 }
+
+#leaderboard { width: 400px; max-width: 100%; margin: 12px auto 0; color: #fff; font-family: inherit; }
+#leaderboard h2 { margin: 0 0 6px; font-size: 16px; text-align: center; }
+#lb-list { margin: 0; padding-left: 24px; font-size: 14px; }
+#lb-list li span:last-child { float: right; }
+#lb-form { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+#lb-form[hidden] { display: none; }
+#lb-form label { flex-basis: 100%; font-size: 13px; }
+#lb-form input { flex: 1; min-width: 0; padding: 6px; }
+#lb-status { min-height: 1em; font-size: 12px; text-align: center; margin: 6px 0 0; }
