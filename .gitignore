@@ -2,3 +2,5 @@ node_modules
 .wrangler
 .dev.vars
 .env
+# Local deploy config (copy from wrangler.example.jsonc)
+wrangler.jsonc

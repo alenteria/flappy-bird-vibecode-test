@@ -13,4 +13,5 @@ wrangler.jsonc
 package.json
 package-lock.json
 README.md
-DEPLOY.md
+DEPLOY.mdwrangler.example.jsonc
+scripts
