@@ -1,0 +1,16 @@
+node_modules
+.git
+.github
+.wrangler
+.gitignore
+.assetsignore
+.dev.vars
+test
+src
+migrations
+seed
+wrangler.jsonc
+package.json
+package-lock.json
+README.md
+DEPLOY.md
