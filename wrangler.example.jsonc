@@ -1,0 +1,29 @@
+// Example deploy config. Copy it to wrangler.jsonc (which is gitignored) and
+// fill in your own values:
+//
+//   cp wrangler.example.jsonc wrangler.jsonc
+//
+// `npm run deploy` and the db:* scripts read wrangler.jsonc.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flappy-bird",
+  // Optional: your Cloudflare account id. Leave it out to use the account
+  // you are logged in to with `npx wrangler login`, or set
+  // CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN in .env (also gitignored).
+  // "account_id": "<your-account-id>",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "flappy-bird-db",
+      // From `npx wrangler d1 create flappy-bird-db`.
+      "database_id": "<your-d1-database-id>",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
