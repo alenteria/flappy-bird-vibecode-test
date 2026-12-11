@@ -4,7 +4,13 @@
   "private": true,
   "description": "Static HTML5 canvas Flappy Bird",
   "scripts": {
-    "test": "node --test test/logic.test.js",
-    "start": "python3 -m http.server 8000"
+    "test": "node --test test/logic.test.js test/worker.test.mjs",
+    "start": "python3 -m http.server 8000",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply flappy-bird-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply flappy-bird-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }
