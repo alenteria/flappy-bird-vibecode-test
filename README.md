@@ -52,3 +52,21 @@ npm test
 - `game.js` — rendering, input and audio
 - `game-logic.js` — pure, DOM-free game logic
 - `test/logic.test.js` — logic tests
+
+## Deploy (Cloudflare Workers + D1)
+
+Deploy settings live in `wrangler.jsonc`, which is gitignored so each person keeps their own account and database ids. Set it up once:
+
+```
+cp wrangler.example.jsonc wrangler.jsonc   # then fill in database_id (and account_id if needed)
+npx wrangler login                         # or set CLOUDFLARE_API_TOKEN in .env
+npm run db:migrate:remote                  # first deploy only
+```
+
+Then deploy with:
+
+```
+npm run deploy
+```
+
+Extra flags go to wrangler, e.g. `npm run deploy -- --dry-run`.
